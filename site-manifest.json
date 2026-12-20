@@ -1,0 +1,32 @@
+{
+  "version": "5",
+  "brand": "ClearCalc",
+  "pages": [
+    "index.html",
+    "calculators/time-duration.html",
+    "calculators/salary-converter.html",
+    "calculators/percentage-calculator.html",
+    "calculators/unit-converter.html",
+    "calculators/tip-calculator.html",
+    "calculators/discount-calculator.html",
+    "calculators/date-difference.html",
+    "calculators/overtime-pay.html",
+    "calculators/age-calculator.html",
+    "calculators/loan-payment.html",
+    "categories/work-money.html",
+    "categories/time-dates.html",
+    "categories/mathematics.html",
+    "categories/unit-conversions.html",
+    "about.html",
+    "contact.html",
+    "privacy.html"
+  ],
+  "calculator_count": 10,
+  "categories": [
+    "work-money",
+    "time-dates",
+    "mathematics",
+    "unit-conversions"
+  ],
+  "generated": "2026-12-16"
+}
